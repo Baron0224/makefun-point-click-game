@@ -1,1 +1,24 @@
-placeholder
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Last Light of Gull Rock</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #101820; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #stage { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #1a2836;
+    border: 1px solid #33475c; box-sizing: border-box; cursor: default; }
+  #hint { color: #8fa8bf; font: 13px/1.5 system-ui, sans-serif; text-align: center;
+    padding: 6px 10px 0; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Click things to look, take and use. Click an inventory item, then a hotspot, to use it there.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
